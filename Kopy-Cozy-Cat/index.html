@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>Kopy's Cozy Room · Virtual Cat</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pixelify-sans@5/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pixelify-sans@5/600.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="hud">
+      <div class="hud-left">
+        <div class="name-row"><span id="cat-name">Kopy</span><span id="rel-badge" class="rel-badge">Stranger</span></div>
+        <div class="mood-row">feeling <span id="mood">calm</span></div>
+      </div>
+      <div id="stats" class="stats"></div>
+      <button id="btn-music" class="musicbtn" aria-label="Music"></button>
+      <div id="coinbox" class="coinbox" title="Coins"><span id="coin-ic"></span><span id="coins">0</span></div>
+    </header>
+
+    <main class="main">
+      <div id="room-wrap" class="room-wrap">
+        <div id="room" class="room">
+          <div class="wall"></div>
+          <div class="wainscot"></div>
+          <div class="floor"></div>
+          <div class="window"></div>
+          <div class="furn-layer"></div>
+          <div class="fx-layer"></div>
+        </div>
+        <div class="dim"></div>
+        <div class="decor-bar"><span>Decorate mode: drag furniture, ⇆ flips, ✕ puts away</span><button id="decor-done" class="btn small">Done</button></div>
+        <div id="tray" class="tray"></div>
+        <div id="dialog" class="dialog"></div>
+        <div id="fade" class="fade"></div>
+      </div>
+
+      <aside id="panel" class="panel">
+        <div class="panel-head"><h2 id="panel-title">Shop</h2><button id="panel-close" class="x" aria-label="Close">✕</button></div>
+        <div id="panel-body" class="panel-body"></div>
+      </aside>
+    </main>
+
+    <div class="actions">
+      <button id="btn-feed" class="act"><span class="ai"></span><span class="lbl">Feed</span></button>
+      <button id="btn-play" class="act"><span class="ai"></span><span class="lbl">Play</span></button>
+      <button id="btn-games" class="act"><span class="ai"></span><span class="lbl">Games</span></button>
+      <button id="btn-care" class="act"><span class="ai"></span><span class="lbl">Care</span></button>
+      <button id="btn-decor" class="act"><span class="ai"></span><span class="lbl">Decorate</span></button>
+      <button id="btn-out" class="act"><span class="ai"></span><span class="lbl">Go Out</span></button>
+    </div>
+
+    <nav class="tabs">
+      <button data-tab="home" class="active">Home</button>
+      <button data-tab="shop">Shop</button>
+      <button data-tab="inventory">Inventory</button>
+      <button data-tab="missions" id="tab-missions">Missions</button>
+      <button data-tab="profile" id="tab-profile">Profile</button>
+    </nav>
+  </div>
+
+  <div id="toasts" class="toasts"></div>
+  <div id="modal" class="modal"></div>
+
+  <script src="js/pixelart.js"></script>
+  <script src="js/pixelart2.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/cat.js"></script>
+  <script src="js/minigames.js"></script>
+  <script src="js/park.js"></script>
+  <script src="js/care.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
